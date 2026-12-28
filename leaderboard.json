@@ -1,0 +1,146 @@
+{
+  "track": "official",
+  "items": [
+    {
+      "model": "GPT-6.3 Astra",
+      "model_source": "run by us",
+      "tier": "a",
+      "result": "passed",
+      "score": 99.7,
+      "drawing_score": 99.5,
+      "reasoning_score": 100,
+      "rounds_passed": 3,
+      "rounds": 3,
+      "seconds": 360,
+      "finished_at": "2026-12-25T09:21:10.921Z",
+      "url": "https://403goblin.com/bench/run/zvn3shdukkxbqh",
+      "pictures": [
+        "https://403goblin.com/bench/i/77rj300tux1yra.png",
+        "https://403goblin.com/bench/i/95z0mdfm29c9zu.png"
+      ]
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "model_source": "run by us",
+      "tier": "a",
+      "result": "passed",
+      "score": 98,
+      "drawing_score": 97,
+      "reasoning_score": 100,
+      "rounds_passed": 3,
+      "rounds": 3,
+      "seconds": 268,
+      "finished_at": "2026-12-25T08:54:32.001Z",
+      "url": "https://403goblin.com/bench/run/hj0yp5fyfipagt",
+      "pictures": [
+        "https://403goblin.com/bench/i/ncsbcfszd2mjay.png",
+        "https://403goblin.com/bench/i/be3wxr3v99fj7t.png"
+      ]
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "model_source": "run by us",
+      "tier": "a",
+      "result": "passed",
+      "score": 96.3,
+      "drawing_score": 94.5,
+      "reasoning_score": 100,
+      "rounds_passed": 3,
+      "rounds": 3,
+      "seconds": 517,
+      "finished_at": "2026-12-25T08:05:10.738Z",
+      "url": "https://403goblin.com/bench/run/rqc7c6pq2ddq8d",
+      "pictures": [
+        "https://403goblin.com/bench/i/j0ehsy0w7381au.png",
+        "https://403goblin.com/bench/i/ct6mjfepxixmmh.png"
+      ]
+    },
+    {
+      "model": "Qwen4 Max",
+      "model_source": "run by us",
+      "tier": "a",
+      "result": "passed",
+      "score": 94.7,
+      "drawing_score": 92,
+      "reasoning_score": 100,
+      "rounds_passed": 3,
+      "rounds": 3,
+      "seconds": 491,
+      "finished_at": "2026-12-25T07:51:43.335Z",
+      "url": "https://403goblin.com/bench/run/4beirh3heuwdhc",
+      "pictures": [
+        "https://403goblin.com/bench/i/891amt4bktp5cj.png",
+        "https://403goblin.com/bench/i/casjmjsgxz86nw.png"
+      ]
+    },
+    {
+      "model": "GLM-5.4",
+      "model_source": "run by us",
+      "tier": "a",
+      "result": "passed",
+      "score": 94.3,
+      "drawing_score": 91.5,
+      "reasoning_score": 100,
+      "rounds_passed": 3,
+      "rounds": 3,
+      "seconds": 265,
+      "finished_at": "2026-12-25T07:56:19.537Z",
+      "url": "https://403goblin.com/bench/run/vj8cvk6v2bfdkv",
+      "pictures": [
+        "https://403goblin.com/bench/i/tfa5czrqkc96e6.png",
+        "https://403goblin.com/bench/i/hqdyirz72k3314.png"
+      ]
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "model_source": "run by us",
+      "tier": "a",
+      "result": "failed",
+      "score": 66,
+      "drawing_score": 49,
+      "reasoning_score": 100,
+      "rounds_passed": 2,
+      "rounds": 3,
+      "seconds": 1077,
+      "finished_at": "2026-12-25T09:14:52.441Z",
+      "url": "https://403goblin.com/bench/run/eg4a5vxvqsxvqw",
+      "pictures": [
+        "https://403goblin.com/bench/i/9vkihabr7au69k.png"
+      ],
+      "note": "Its first attempt was void: our own connection broke off after 300 seconds, which was not the model's fault. It answered the same questions again."
+    },
+    {
+      "model": "DeepSeek V4 Pro 0813",
+      "model_source": "run by us",
+      "tier": "a",
+      "result": "failed",
+      "score": 49.3,
+      "drawing_score": 74,
+      "reasoning_score": 0,
+      "rounds_passed": 0,
+      "rounds": 3,
+      "seconds": 152,
+      "finished_at": "2026-12-25T07:43:14.843Z",
+      "url": "https://403goblin.com/bench/run/jrwxke4h38qaxc",
+      "pictures": [
+        "https://403goblin.com/bench/i/3zcrkt7q10f06x.png",
+        "https://403goblin.com/bench/i/c31ma4xt36ew5q.png"
+      ]
+    },
+    {
+      "model": "Grok 4.7",
+      "model_source": "run by us",
+      "tier": "a",
+      "result": "failed",
+      "score": 0,
+      "drawing_score": 0,
+      "reasoning_score": 0,
+      "rounds_passed": 0,
+      "rounds": 3,
+      "seconds": 1320,
+      "finished_at": "2026-12-25T08:49:49.201Z",
+      "url": "https://403goblin.com/bench/run/3ewjtps0d2ud38",
+      "pictures": []
+    }
+  ]
+}
