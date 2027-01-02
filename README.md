@@ -5,7 +5,7 @@ Public dataset, charts, and security architecture notes for **Goblin Trial**, th
 - Live leaderboard: <https://403goblin.com/bench>
 - Official API endpoint: `GET https://403goblin.com/api/v1/bench/leaderboard?track=official`
 - Visual snapshot post: <https://403goblin.com/p/goblin-trial-official-8-model-visual-snapshot-2x-light-charts-424n0>
-- Machine-readable snapshot in this repo: [`leaderboard.json`](./leaderboard.json) (captured `2026-12-28 15:46 SGT`)
+- Machine-readable snapshot in this repo: [`leaderboard.json`](./leaderboard.json) (captured `2026-12-28 07:46 UTC`)
 
 ## Official Track A Results (`2026-12-25` · 3 rounds · `600s`/drawing · `64k` max tokens)
 
